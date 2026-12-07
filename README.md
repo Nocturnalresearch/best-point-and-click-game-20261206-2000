@@ -1,8 +1,8 @@
 # The Last Light of Gull Rock
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![make.fun](https://img.shields.io/badge/make.fun-best--point--and--click--game--20261206--2000-blue)](https://make.fun/c/best-point-and-click-game-20261206-2000)
-[![Node](https://img.shields.io/badge/node-22-green)](https://nodejs.org/)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Nocturnalresearch/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Nocturnalresearch/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A cozy point-and-click adventure in one painted scene. You are **Wren**, a young
 lighthouse keeper in a yellow oilskin coat, in her cottage on Gull Rock at dusk.
