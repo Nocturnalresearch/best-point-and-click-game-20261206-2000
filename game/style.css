@@ -1,0 +1,32 @@
+/* The Last Light of Gull Rock — page chrome around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1e26; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #e8d9b0;
+}
+#stage {
+  width: min(1280px, 100vw);
+  padding: 10px 10px 4px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #5a4632;
+  border-radius: 8px;
+  background: #123038;
+  cursor: default;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+}
+#hint {
+  margin: 6px 2px 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #b9a06a;
+  text-align: center;
+}
